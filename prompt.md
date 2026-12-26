@@ -19,7 +19,7 @@ You are my planning partner. Build the system below with me, in stages. This pro
 
 Find out, one question at a time:
 1. What I want this project to do for me, and the period it covers.
-2. **Which other Claude projects I have, if any.** For each one: its name, what it covers, and whether it is active, finished or paused. There is no minimum or maximum.
+2. **Which other Claude projects I have, if any.** For each one: its name, what it covers, and whether it is active, finished or paused. None is a perfectly good answer, and there is no maximum.
 3. Which lists or plans I keep elsewhere (a spreadsheet, a notes app, an event plan), and what made earlier systems fail.
 4. Which calendar I use, and which account my events are saved in. A phone's calendar app can show events from several accounts.
 5. What I want to keep on paper or do by hand. Leave that alone.
@@ -78,7 +78,17 @@ updates/            one file per linked project
 
 If I don't want GitHub, keep `progress.md` in the project files. Other projects then send updates when I paste them here.
 
-## Stage 4. Link my other projects, however many there are
+## Stage 4. Link my other projects, if I want to
+
+**This stage is optional.** Linking is a way to fit the system to how I work and to the projects I already have. Don't suggest that I create new projects just to link them, and don't treat having none as something missing.
+
+**First, help me choose how to link.** On some paid plans (Pro, Max and Ultra as of December 2026), Claude projects can message each other, and can read each other if I allow access. Check the current documentation and what my plan offers: https://code.claude.com/docs/en/claude-projects. Then recommend one of these for each project:
+
+- **Built-in messages or access:** enough when I only want to pass on a decision, ask a question or hand over work. Before I turn on access, tell me what it opens: Claude in all my other projects can then read that project's conversation, threads, files and instructions, and can also stop, rename or archive its threads.
+- **Updates in the repo:** better when I want regular updates for the review, a dated record I can open and edit, or to share only a few lines. This also works on plans without the built-in feature, if the project can write to GitHub.
+- **Both:** messages for quick questions, the repo for regular updates.
+
+The rest of this stage sets up updates in the repo.
 
 `projects.md` is the only list of linked projects. Every review reads this list, so adding or removing a project never means rebuilding anything:
 
@@ -86,7 +96,7 @@ If I don't want GitHub, keep `progress.md` in the project files. Other projects 
 |---|---|---|---|---|---|
 | *name* | *area* | `updates/<short-name>.md` | *28th, monthly* | *private topics* | active / paused / ended |
 
-**With no linked projects,** skip the rest of this stage. Reviews then use the plan and my ticks.
+**With no linked projects,** or only built-in messages, skip the rest of this stage. Reviews then use the plan and my ticks.
 
 **For each project, one at a time:**
 1. I add the repo in that project's settings. If it has no such setting, or can't write to GitHub, use the manual way below.
